@@ -13,7 +13,7 @@ import qs.Ui
 //   critAt    percent at or above which it is fully red (default 90)
 BarWidget {
   id: root
-  moduleName: "jc731.sysmon"
+  moduleName: "io.github.jc731.sysmon"
 
   property int memPercent: 0
   property int swapPercent: 0

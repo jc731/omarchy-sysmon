@@ -20,19 +20,19 @@ omarchy plugin add https://github.com/jc731/omarchy-sysmon.git --enable
 Drag it along the bar to move it, or place it from a script:
 
 ```bash
-omarchy bar move jc731.sysmon --before omarchy.bluetooth
+omarchy bar move io.github.jc731.sysmon --before omarchy.bluetooth
 ```
 
 ## Remove
 
 ```bash
-omarchy plugin remove jc731.sysmon
+omarchy plugin remove io.github.jc731.sysmon
 ```
 
 ## Settings
 
 All optional. Set them on the widget's entry in `~/.config/omarchy/shell.json`,
-or with `omarchy bar set jc731.sysmon <key> <value>`.
+or with `omarchy bar set io.github.jc731.sysmon <key> <value>`.
 
 | Key        | Default | Meaning                                         |
 |------------|---------|-------------------------------------------------|
@@ -46,7 +46,8 @@ or with `omarchy bar set jc731.sysmon <key> <value>`.
 - RAM is `MemTotal - MemAvailable`, so cache that the kernel can reclaim does
   not count as used. Swap shows 0% on a machine without any.
 - CPU is the busy share across all cores since the previous sample.
-- The icons need a Nerd Font, which Omarchy ships by default.
+- The icons need a Nerd Font and the click action needs btop. Omarchy ships
+  both by default; there are no other dependencies.
 - If an edit to the plugin does not show up, run `omarchy restart shell`.
 
 ## License

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "jc731.sysmon",
+  "id": "io.github.jc731.sysmon",
   "name": "System monitor",
   "version": "1.0.0",
   "author": "jc731",
