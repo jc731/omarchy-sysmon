@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // RAM / swap / CPU usage in one bordered box. Each number shifts from green
@@ -137,9 +138,9 @@ BarWidget {
     width: implicitWidth
     height: implicitHeight
     radius: Math.min(4, Style.cornerRadius > 0 ? Style.cornerRadius : 4)
-    color: Util.alpha(Color.foreground, mouse.containsMouse ? 0.14 : 0.07)
+    color: Util.alpha(Commons.Color.foreground, mouse.containsMouse ? 0.14 : 0.07)
     border.width: 1
-    border.color: Util.alpha(Color.foreground, 0.28)
+    border.color: Util.alpha(Commons.Color.foreground, 0.28)
 
     Grid {
       id: grid
