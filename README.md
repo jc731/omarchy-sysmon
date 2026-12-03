@@ -4,7 +4,7 @@ A small bar widget for the [Omarchy](https://omarchy.org) shell that shows RAM,
 swap and CPU usage as three percentages in one box. Each number shifts from
 green through yellow to red as it climbs.
 
-![The widget in the bar](screenshot.png)
+![The widget in the bar](preview.png)
 
 - Hover for used / total GiB of RAM and swap.
 - Click to open btop.
@@ -21,6 +21,12 @@ Drag it along the bar to move it, or place it from a script:
 
 ```bash
 omarchy bar move jc731.sysmon --before omarchy.bluetooth
+```
+
+## Remove
+
+```bash
+omarchy plugin remove jc731.sysmon
 ```
 
 ## Settings
