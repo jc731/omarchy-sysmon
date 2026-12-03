@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "jc731.sysmon",
+  "name": "System monitor",
+  "version": "1.0.0",
+  "author": "jc731",
+  "description": "RAM, swap and CPU usage percentages, colored green to red",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "SysMon.qml"
+  },
+  "barWidget": {
+    "displayName": "System monitor",
+    "description": "RAM, swap and CPU usage percentages, colored green to red",
+    "category": "System",
+    "defaultSection": "right",
+    "allowMultiple": false
+  },
+  "license": "MIT",
+  "repository": "https://github.com/jc731/omarchy-sysmon"
+}
